@@ -1,0 +1,8 @@
+{
+  "name": "VisionLab CNN",
+  "description": "Atelier interactif de classification d'images par réseaux de neurones convolutifs (CNN), benchmark CIFAR-10 et Transfer Learning TensorFlow / PyTorch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
